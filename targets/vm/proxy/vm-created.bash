@@ -1,5 +1,4 @@
 #!/usr/bin/env blarg
-# shellcheck disable=SC2034  # variables used inside snippet
 
-NIC_NETWORK="${VM_PROXY_NETWORK}"
+# VM_NAME should be defined in main.bash
 snippet vm-created
