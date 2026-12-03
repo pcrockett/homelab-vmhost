@@ -5,9 +5,8 @@
 Default network configuration for VMs:
 
 - One Incus network per VM, unless there's an explicit need for VMs to communicate
-- Networks are created in `[ref:vm/networks-created]` and ACLs are configured in
-  `[ref:vm/networks-isolated]` to drop all outgoing traffic for all private network
-  ranges
+- Networks are created with isolated ACLs in `[ref:snippet/arch-vm-provisioned]`. ACLs
+  are configured to drop all outgoing traffic for all private network ranges.
 - The ACLs do allow one exception: VMs may send and receive Tailscale traffic to private
   network ranges. This is a big performance boost that enables my other devices on the
   same LAN to establish direct connections, avoid going through the Tailscale relay.

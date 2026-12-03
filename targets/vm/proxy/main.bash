@@ -1,10 +1,5 @@
 #!/usr/bin/env blarg
+# shellcheck disable=SC2034  # variables used inside snippet
 
-export VM_NAME=proxy
-
-targets=(
-  tailscale-provisioned
-  sudoers-configured
-)
-
-depends_on "${targets[@]}"
+VM_NAME=proxy
+snippet arch-vm-provisioned
