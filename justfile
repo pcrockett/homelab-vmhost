@@ -21,10 +21,6 @@ remote command: clear-logs
 
 # Open interactive shell via SSH
 ssh:
-    @# screen flags:
-    @#
-    @# -R: attach to a session if possible, otherwise create a new one
-    @#
     @# bash flags:
     @#
     @# -i (interactive): uses .bashrc
