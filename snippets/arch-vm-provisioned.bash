@@ -108,8 +108,9 @@ apply() {
 
   if ! vm_keyring_is_initialized; then
     vm_run pacman -Sy --needed --noconfirm archlinux-keyring
+    vm_run pacman-key --init
     vm_run pacman-key --populate archlinux
-    vm_run touch "${MARKER_FILE}"
+    vm_run touch "${PACMAN_KEYRING_MARKER_FILE}"
   fi
 
   if ! vm_nonroot_user_exists; then
