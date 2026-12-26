@@ -6,6 +6,7 @@ targets=(
   scratch/main
   docker/main
   proxy/main
+  halloumi/main
 )
 
 depends_on "${targets[@]}"
