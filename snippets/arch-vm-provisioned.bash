@@ -136,6 +136,6 @@ apply() {
     TS_AUTH_KEY="$(bw_value tailscale.auth-key)"
 
     vm_run systemctl enable --now tailscaled.service
-    vm_run tailscale up --ssh --auth-key="${TS_AUTH_KEY}"
+    vm_run tailscale up --ssh --accept-dns --auth-key="${TS_AUTH_KEY}"
   fi
 }
